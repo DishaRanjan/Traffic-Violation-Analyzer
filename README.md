@@ -27,7 +27,7 @@ src/
 ## ⚡ Getting Started
 
 ### 1. Clone the repository
-git clone https://github.com/your-username/traffic-violation-analyzer.git
+git clone https://github.com/DishaRanjan/Traffic-Violation-Analyzer.git
 cd traffic-violation-analyzer/project
 
 ### 2. Install dependencies
